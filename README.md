@@ -435,20 +435,19 @@ This project demonstrates a reproducible open-data GIS workflow in R for screeni
 \---
 
 
+## 10. License & Data Attribution
 
-\## 10. License \& Data Attribution
+### Code License
+This repository’s **code** is licensed under the **MIT License**.  
 
+### Data Licensing and Attribution
+Geospatial datasets in `data/` are provided for reproducibility and remain subject to their **original source licenses and terms**.  
+Users are responsible for verifying reuse permissions before redistribution or commercial use.
 
+Key sources include:
 
-Code in this repository should be licensed explicitly (e.g., MIT).  
-
-Spatial data sources retain their original licenses and attribution requirements:
-
-
-
-\- OpenStreetMap data: \*\*ODbL\*\*
-
-\- NOAA IBTrACS: public NOAA data policy applies
-
-\- Other datasets: follow original provider terms
-
+- **OpenStreetMap (via BBBike extract):** ODbL 1.0  
+- **NOAA IBTrACS:** NOAA/NCEI terms  
+- **GADM:** academic/non-commercial restrictions may apply (check latest terms)  
+- **Dartmouth Flood Observatory:** follow provider terms  
+- **SRTM / GPW inputs (via geodata):** provider-specific terms

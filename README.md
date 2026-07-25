@@ -1,16 +1,10 @@
-\# GIS-Based Hospital Site Suitability Analysis (Kancheepuram District, Tamil Nadu)
+# GIS-Based Hospital Site Suitability Analysis (Kancheepuram District, Tamil Nadu)
 
+## Abstract
 
+This project identifies suitable locations for new hospital facilities in **Kancheepuram District, Tamil Nadu, India**, using a **GIS-based multi-criteria overlay analysis**. Five criteria—**elevation**, **population density**, **distance from historical flood events**, **distance from historical cyclone tracks**, and **proximity to the road network**—were each reclassified onto a common **1–5 ordinal suitability scale** and summed with equal weighting to produce a composite suitability raster.
 
-\## Abstract
-
-
-
-This project identifies suitable locations for new hospital facilities in \*\*Kancheepuram District, Tamil Nadu, India\*\*, using a \*\*GIS-based multi-criteria overlay analysis\*\*. Five criteria—\*\*elevation\*\*, \*\*population density\*\*, \*\*distance from historical flood events\*\*, \*\*distance from historical cyclone tracks\*\*, and \*\*proximity to the road network\*\*—were each reclassified onto a common \*\*1–5 ordinal suitability scale\*\* and summed with equal weighting to produce a composite suitability raster.
-
-
-
-The top candidate sites were then extracted using a minimum inter-site spacing constraint of \*\*20 km\*\*, ensuring geographic spread and reducing redundant clustering of recommendations.
+The top candidate sites were then extracted using a minimum inter-site spacing constraint of **20 km**, ensuring geographic spread and reducing redundant clustering of recommendations.
 
 
 
